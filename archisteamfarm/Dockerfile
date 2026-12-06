@@ -1,4 +1,4 @@
-FROM ghcr.io/justarchinet/archisteamfarm:latest@sha256:60527adac5e008f08f4852d3c82a3ab5f3c7eb3311c05611b291f40669990efd
+FROM ghcr.io/justarchinet/archisteamfarm:latest@sha256:22142f6941b914b5d22aa63546a235a435c59ce71bf2904dada986994b3d4b3d
 
 # Overlay files
 COPY rootfs /
