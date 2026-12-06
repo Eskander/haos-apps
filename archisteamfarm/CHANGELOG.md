@@ -1,3 +1,5 @@
+## 7.0.0.11
+- Update justarchinet/archisteamfarm to 7.0.0.11
 ## 6.3.11.7
 - Update justarchinet/archisteamfarm to 6.3.11.7
 ## 6.3.10.6

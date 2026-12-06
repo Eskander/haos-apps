@@ -1,5 +1,5 @@
 name: ArchiSteamFarm
-version: "6.3.11.7"
+version: "7.0.0.11"
 slug: archisteamfarm
 description: C# application with primary purpose of farming Steam cards from multiple accounts simultaneously
 url: https://github.com/Eskander/haos-apps
