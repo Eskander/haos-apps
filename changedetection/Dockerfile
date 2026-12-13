@@ -1,1 +1,1 @@
-FROM ghcr.io/dgtlmoon/changedetection.io:0.71.1
+FROM ghcr.io/dgtlmoon/changedetection.io:0.71.3
