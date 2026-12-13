@@ -1,4 +1,4 @@
-FROM ghcr.io/homer-dashboard/homer:v26.11.4
+FROM ghcr.io/homer-dashboard/homer:v26.12.1
 
 # Use root
 USER 0
