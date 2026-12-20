@@ -1,3 +1,5 @@
+## 0.71.4
+- Update dgtlmoon/changedetection.io to 0.71.4
 ## 0.71.3
 - Update dgtlmoon/changedetection.io to 0.71.3
 ## 0.71.1
