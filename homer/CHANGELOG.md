@@ -1,3 +1,5 @@
+## v26.12.3
+- Update homer-dashboard/homer to v26.12.3
 ## v26.12.2
 - Update homer-dashboard/homer to v26.12.2
 ## v26.12.1
